@@ -1,8 +1,13 @@
-## 共享者名单
+### 贡献者名单
 
-## 捐赠名单
-### 捐款列表 
-按时间排序
+- [opdss](https://github.com//opdss) 还有点问题
+- [henry51](https://github.com/[henry51])
+- [zeekvfu](https://github.com/zeekvfu)
+- [Zhao Min](https://github.com/zhaozhemin)
+- [guoruibiao](https://github.com/guoruibiao)  [博客](http://blog.csdn.net/marksinoberg)
+
+
+### 捐款列表 按时间排序
 格式：时间 - 捐款人昵称 - 金额 - 备注
 其中捐款人昵称和金额根据捐款人意愿决定是否显示，??? 代表不显示。
 #### 2017
