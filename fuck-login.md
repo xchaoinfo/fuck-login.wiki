@@ -1,6 +1,6 @@
 ### 贡献者名单
 
-- [opdss](https://github.com//opdss) 还有点问题
+- [opdss](https://github.com//opdss)
 - [henry51](https://github.com/[henry51])
 - [zeekvfu](https://github.com/zeekvfu)
 - [Zhao Min](https://github.com/zhaozhemin)
